@@ -67,12 +67,13 @@ export default function Intro() {
 				className="mb-10 mt-4 px-4 text-2xl font-medium !leading-[1.5] sm:text-4xl"
 				{...fadeUp}
 			>
-				<span className="font-bold">Hello, I'm Oleh Kliapko.</span>{" "}
-				<span className="font-bold">Banking executive</span> &{" "}
-				<span className="font-bold">full-stack developer</span> with{" "}
-				<span className="font-bold">20+ years</span> in retail & premium
-				banking, building apps on{" "}
-				<span className="underline">React / React Native</span>.
+				<span className="font-bold">Hello, I'm Oleh Kliapko.</span>
+				<br />
+				<span className="font-bold">Banking executive</span> with{" "}
+				<span className="font-bold">20+ years</span> in retail & premium banking{" "}
+				& <span className="font-bold">full-stack developer</span> with{" "}
+				<span className="font-bold">3+ years</span>, building apps in parallel,
+				using React / React Native, Node.js.
 			</motion.h1>
 
 			<motion.div

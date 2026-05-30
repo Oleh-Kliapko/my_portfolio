@@ -1,8 +1,7 @@
 import { StaticImageData } from "next/image"
 import { createElement } from "react"
-import { CgWorkAlt } from "react-icons/cg"
 import { FaReact } from "react-icons/fa"
-import { LuGraduationCap } from "react-icons/lu"
+import { LuBriefcase, LuBuilding2 } from "react-icons/lu"
 
 import gameHub from "@/public/game-hub.png"
 import jobSeeker from "@/public/job-seeker.png"
@@ -45,15 +44,15 @@ export const socialLinks = {
 
 export const experiencesData = [
 	{
-		title: "Sense Bank — Head of Personal Service Development",
+		title: "Sense Bank - Head of Personal Service Development",
 		location: "Kyiv, Ukraine",
 		description:
 			"Leading personal service development across 7 regions, managing 100+ personal managers. Affluent client base grew 36% in 2025.",
-		icon: createElement(CgWorkAlt),
+		icon: createElement(LuBriefcase),
 		date: "May 2024 – present",
 	},
 	{
-		title: "IT Development — Full-Stack & Mobile",
+		title: "IT Development - Full-Stack & Mobile",
 		location: "Remote (hobby, parallel)",
 		description:
 			"Published Seizures Diary on the App Store. Built 10+ projects using React, React Native, Next.js, Node.js, and MongoDB. Completed full-stack bootcamp at GoIT.",
@@ -61,11 +60,11 @@ export const experiencesData = [
 		date: "2023 – present",
 	},
 	{
-		title: "Banking Career — PrivatBank · Sberbank · Ukrgazbank · Ukrposhta",
+		title: "Banking Career - PrivatBank · Sberbank · Ukrgazbank · Ukrposhta",
 		location: "Kyiv, Ukraine",
 		description:
 			"22 years of progressive leadership in retail and premium banking: branch director, regional head, product manager. Deep expertise in affluent client servicing.",
-		icon: createElement(LuGraduationCap),
+		icon: createElement(LuBuilding2),
 		date: "2002 – 2024",
 	},
 ] as const
