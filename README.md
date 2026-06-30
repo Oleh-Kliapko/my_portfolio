@@ -2,7 +2,7 @@
 
 Personal portfolio website built with Next.js 15, TypeScript, and Tailwind CSS.
 
-🌐 **Live:** [my-portfolio-ten-gules-69.vercel.app](https://my-portfolio-ten-gules-69.vercel.app)
+🌐 **Live:** [my-portfolio](https://oleh-kliapko-portfolio.vercel.app)
 
 ## Stack
 
